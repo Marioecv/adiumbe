@@ -1,0 +1,7 @@
+# Archivos de configuración local - NO subir nunca
+adium.env
+*.env
+gcp-key.json
+
+# (si quieres, puedes agregar más cosas aquí)
+EOF

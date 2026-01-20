@@ -1,0 +1,33 @@
+# Ignorar archivos y carpetas no necesarias para la construcción del contenedor
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorar entornos y configuraciones específicas de desarrollo
+# Esto se elimina ya que cippry.env es necesario
+# cippry.env
+#environment.yml
+#gcp-key.json
+
+# Ignorar archivos de pruebas o scripts no necesarios
+#drop_and_clean_tables.py
+#drop_user_table.py
+
+# Ignorar el directorio .vscode (si existe) o cualquier otro archivo IDE
+.vscode/
+
+# Ignorar los archivos de lock de conda
+*.lock
+
+# Ignorar el archivo de configuración de CORS
+#gcp/cors.json
+
+# Ignorar archivos temporales de Docker
+Dockerfile*
+
+# No ignorar el archivo de requirements.txt ni los archivos fuente
+!requirements.txt
+!adiumpy/**/*.py
+!adium.env  # No ignorar el archivo de variables de entorno
+!app.py  # No ignorar el archivo app.py
